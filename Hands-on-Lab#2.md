@@ -99,6 +99,15 @@ model = LogisticRegression(max_iter=1000)
 
 model.fit(X_train_scaled, y_train)
 ```
+Puedes comprobar cuántas iteraciones realizó realmente:
+```python
+
+print(model.n_iter_)
+```
+
+
+
+
 
 ---
 
