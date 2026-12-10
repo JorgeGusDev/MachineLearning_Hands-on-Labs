@@ -27,12 +27,21 @@ from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_sc
 
 ## 2. Cargar el dataset
 
-Cargamos el archivo CSV del dataset Iris desde Kaggle.
-
-Dataset: https://www.kaggle.com/datasets/uciml/iris/data
+Cargamos el archivo CSV del dataset Iris desde Kaggle. https://www.kaggle.com/datasets/uciml/iris/data
 
 ```python
 data = pd.read_csv("path.csv")
+```
+
+O desde Colab con Hugging Face. https://huggingface.co/datasets/scikit-learn/iris
+```python
+
+from datasets import load_dataset
+
+dataset = load_dataset("scikit-learn/iris")
+data = dataset["train"].to_pandas()
+
+data.head()
 ```
 
 ---
