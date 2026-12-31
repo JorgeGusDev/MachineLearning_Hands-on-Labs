@@ -235,4 +235,6 @@ significa que el dataset puede tener valores nulos, columnas con nombres diferen
 ## Statement
 Utilizando el dataset California Housing de Hugging Face https://huggingface.co/datasets/gvlassis/california_housing, desarrolla un modelo de Regresión Lineal Múltiple con Gradient Descent para predecir el valor medio de las viviendas (`MedHouseVal`) en California, considerando variables como el ingreso medio (`MedInc`), la antigüedad de las viviendas (`HouseAge`) y el número de habitaciones (`AveRooms`). 
 
-Implementa el algoritmo desde cero, analiza la convergencia de la función de costo y evalúa las predicciones mediante métricas de desempeño, como MAE (Mean Absolute Error), MSE (Mean Squared Error), u otra que consideres necesaria. Finalmente, analiza el desempeño del modelo, compara los valores reales con los valores predichos e interpreta cómo influyen los parámetros aprendidos en las predicciones.
+El desarrollo del modelo deberá contemplar la división del conjunto de datos en entrenamiento y prueba, la implementación del algoritmo y el análisis de la convergencia de la función de costo. Asimismo, se deberá evaluar el desempeño predictivo mediante métricas como MAE (Mean Absolute Error), MSE (Mean Squared Error), RMSE (Root Mean Squared Error) u otras que consideres pertinentes.
+
+Finalmente, explica cómo la magnitud y el signo de los parámetros aprendidos reflejan la influencia de cada variable independiente en las predicciones del modelo.
