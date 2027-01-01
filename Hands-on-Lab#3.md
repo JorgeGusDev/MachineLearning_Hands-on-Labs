@@ -165,6 +165,7 @@ lgbm = LGBMClassifier(
     n_estimators=1000,
     learning_rate=0.05,
     max_depth=4,
+    # num_leaves=31,         # Máximo de hojas por árbol por defecto
     verbosity=-1,
     random_state=42
 )
