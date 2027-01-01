@@ -1,12 +1,10 @@
 # Hands-on-Lab#3: Decision Trees for Classification
 
-## 1. Dataset
+## Prompt
 
-**[Breast Cancer Wisconsin Diagnostic Dataset](https://huggingface.co/datasets/scikit-learn/breast-cancer-wisconsin)**
-- 569 records.
-- 30 numerical features.
-- Target variable: `diagnosis` (Benign / Malignant).
-- Features are derived from digitized images of fine needle aspirate (FNA) of breast masses.
+Implement a Decision Tree model to classify breast tumors as benign or malignant, using the [Breast Cancer Wisconsin Diagnostic](https://huggingface.co/datasets/scikit-learn/breast-cancer-wisconsin) dataset available on Hugging Face. Use the 30 numerical features related to cell nucleus properties as independent variables and the diagnosis (`diagnosis`) as the target variable. Perform data preparation, model training using the Gini criterion, performance evaluation, decision tree visualization, and feature importance analysis. Optionally, implement Random Forest and LightGBM models to compare their results.
+
+Finally, complete the Statement proposed in the laboratory.
 
 ---
 
