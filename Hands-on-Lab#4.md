@@ -6,6 +6,9 @@ Implementa un modelo de Máquinas de Vectores de Soporte (SVM) para clasificar f
 
 Finalmente, visualiza e interpreta la frontera de decisión, los márgenes y los vectores de soporte.
 
+Entrega un notebook (`.ipynb`) que incluya la implementación, los resultados, las visualizaciones y las conclusiones de todo el laboratorio.
+
+
 ---
 
 ## 1. Cargar y explorar el dataset
