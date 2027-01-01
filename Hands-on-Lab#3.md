@@ -18,6 +18,7 @@ Finally, complete the Statement proposed in the laboratory.
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
+import numpy as np
 
 from datasets import load_dataset
 from sklearn.model_selection import train_test_split
@@ -69,8 +70,9 @@ X_train, X_test, y_train, y_test = train_test_split(
 ```python
 model = DecisionTreeClassifier(
     criterion="gini",
-    max_depth=4,
-    random_state=42
+    max_depth=6,
+    random_state=42,
+    min_samples_leaf=3,
 )
 
 model.fit(X_train, y_train)
@@ -85,15 +87,25 @@ print("Accuracy:", accuracy_score(y_test, y_pred))
 
 print(classification_report(y_test, y_pred))
 
+cm = confusion_matrix(y_test, y_pred)
+
+labels = np.array([
+    [f"TN\n{cm[0,0]}", f"FP\n{cm[0,1]}"],
+    [f"FN\n{cm[1,0]}", f"TP\n{cm[1,1]}"]
+])
+
 sns.heatmap(
-    confusion_matrix(y_test, y_pred),
-    annot=True,
-    fmt="d",
-    cmap="Blues"
+    cm,
+    annot=labels,
+    fmt="",
+    cmap="Blues",
+    xticklabels=["Benign", "Malignant"],
+    yticklabels=["Benign", "Malignant"]
 )
 
 plt.xlabel("Predicted")
 plt.ylabel("Actual")
+plt.title("Confusion Matrix")
 plt.show()
 ```
 
@@ -164,10 +176,13 @@ from lightgbm import LGBMClassifier
 lgbm = LGBMClassifier(
     n_estimators=1000,
     learning_rate=0.05,
-    max_depth=4,
-    # num_leaves=31,         # Máximo de hojas por árbol por defecto
+    max_depth=3,
+    num_leaves=16,         # Máximo de hojas por árbol por defecto
+    boosting_type="gbdt",  # Estrategia de boosting Gradient Boosting Decision Tree
+    objective="binary",    # Clasificación binaria    
     verbosity=-1,
-    random_state=42
+    random_state=42,
+    min_samples_leaf=3,
 )
 
 lgbm.fit(X_train, y_train)
@@ -196,11 +211,20 @@ print("Decision Tree FN:", fn_dt)
 print("LightGBM FN:", fn_lgbm)
 
 # Confusion matrix
+cm = confusion_matrix(y_test, y_pred_lgbm, labels=["B", "M"])
+
+labels = [
+    [f"TN\n{cm[0,0]}", f"FP\n{cm[0,1]}"],
+    [f"FN\n{cm[1,0]}", f"TP\n{cm[1,1]}"]
+]
+
 sns.heatmap(
-    confusion_matrix(y_test, y_pred_lgbm, labels=["B", "M"]),
-    annot=True,
-    fmt="d",
-    cmap="Blues"
+    cm,
+    annot=labels,
+    fmt="",
+    cmap="Blues",
+    xticklabels=["Benign", "Malignant"],
+    yticklabels=["Benign", "Malignant"]
 )
 
 plt.xlabel("Predicted")
