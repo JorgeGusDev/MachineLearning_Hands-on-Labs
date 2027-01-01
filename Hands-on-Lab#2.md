@@ -169,14 +169,11 @@ El modelo debe clasificar las flores Iris en una de las siguientes especies:
 Como el dataset Iris tiene clases bastante diferenciadas, se espera que el modelo obtenga buenos resultados en Accuracy, Precision, Recall y F1-score.
 
 
-## Statement 
-## **Statement**
-
 ## **Statement**
 
 1\. A partir de los resultados obtenidos en el laboratorio de clasificación de flores Iris, ¿qué métrica de desempeño consideras más idónea para evaluar el modelo y por qué? Justifica tu respuesta considerando las características del dataset y el objetivo de la clasificación.
 
 2\. Utilizando el dataset [Heart Disease UCI](https://huggingface.co/datasets/Nil11/heart-disease-dataset), disponible en Hugging Face, desarrolla un modelo de Regresión Logística para predecir la presencia o ausencia de enfermedades cardíacas, considerando características como la edad (`age`), el colesterol (`chol`), la presión arterial en reposo (`trestbps`) y la frecuencia cardíaca máxima (`thalach`). Transforma la variable objetivo `num` en una clasificación binaria (0: ausencia de enfermedad; 1: presencia de enfermedad, agrupando los valores del 1 al 4). Esta implementación deberá comprender la preparación de los datos, el entrenamiento y la evaluación del modelo mediante Accuracy, Precision, Recall, F1-score, ROC-AUC y Cross-Entropy. Finalmente, identifica la métrica de desempeño más adecuada para este problema y justifica tu elección.
 
-Entrega un notebook (`.ipynb`) que incluya la implementación, los resultados, las visualizaciones y las conclusiones.
+Entrega un notebook (`.ipynb`) que incluya la implementación, los resultados, las visualizaciones y las conclusiones de todo el laboratorio.
 
