@@ -1,10 +1,10 @@
 # Hands-on Lab #5 – Support Vector Machines (SVM)
 
-**Guided dataset:** [Wine Recognition – Scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_wine.html)  
+## Prompt
 
-**Objective:** Train and evaluate SVM classifiers, visualize decision boundaries and support vectors, compare linear, polynomial and RBF kernels, and tune `C` and `gamma`.
+Implement a Support Vector Machine (SVM) model to classify wines into three classes based on their chemical composition, using the [Wine Recognition](https://huggingface.co/datasets/katossky/wine-recognition) dataset available on Hugging Face. Use the 13 chemical features as independent variables and the wine class (`label`) as the target variable. Perform data preparation, model training, comparison of linear, polynomial, and RBF kernels, performance evaluation using Accuracy, Precision, Recall, and F1-score, and hyperparameter tuning of `C` and `gamma` through cross-validation. Visualize and interpret the decision boundaries and support vectors using alcohol content (`alcohol`) and color intensity (`color intensity`).
 
-**Submission:** One `.ipynb` containing executed code, metrics, plots, the individual challenge, and conclusions.
+Finally, complete the Statement proposed in the laboratory.
 
 ## 1. Load and explore the Wine dataset
 The dataset has 178 observations, 13 chemical features, and three wine classes.
