@@ -215,7 +215,7 @@ plt.show()
 
 2\. Utilizando el dataset [Iris](https://huggingface.co/datasets/scikit-learn/iris), disponible en Hugging Face, desarrolla un modelo de árbol de decisión para clasificar flores en tres especies: Setosa, Versicolor y Virginica. Realiza la exploración y preparación de los datos, el entrenamiento y la evaluación del modelo mediante Accuracy, Precision, Recall, F1-score, ROC-AUC y Cross-Entropy. Finalmente, identifica la métrica de desempeño más adecuada para este problema y justifica tu elección. 
 
-Entrega un notebook (`.ipynb`) que incluya la implementación, los resultados, las visualizaciones y las conclusiones.
+Entrega un notebook (`.ipynb`) que incluya la implementación, los resultados, las visualizaciones y las conclusiones de todo el laboratorio.
 
 
 
