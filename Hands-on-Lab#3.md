@@ -147,8 +147,8 @@ from sklearn.ensemble import RandomForestClassifier
 
 rf = RandomForestClassifier(
     n_estimators=1000,
-    max_depth=4,
-    #min_samples_leaf=3,
+    max_depth=6,
+    min_samples_leaf=3,
     random_state=42
 )
 
