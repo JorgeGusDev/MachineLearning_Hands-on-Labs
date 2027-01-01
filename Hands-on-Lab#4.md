@@ -1,6 +1,10 @@
 # Hands-on Lab #4 – Support Vector Machines (SVM)
 
-**Dataset:** [Iris – Scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html)
+## Prompt
+
+Implementa un modelo de Máquinas de Vectores de Soporte (SVM) para clasificar flores Iris en dos especies: Setosa y Versicolor, empleando el dataset [Iris](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html) disponible en Scikit-learn. Utiliza como variables independientes la longitud del pétalo (`petal_length`) y el ancho del pétalo (`petal_width`), y como variable objetivo la especie de la flor (`species`). Realiza la visualización, división y estandarización de los datos, el entrenamiento del modelo mediante un kernel lineal y la evaluación de su desempeño mediante Accuracy, Precision, Recall, F1-score y la matriz de confusión. 
+
+Finalmente, visualiza e interpreta la frontera de decisión, los márgenes y los vectores de soporte.
 
 ---
 
