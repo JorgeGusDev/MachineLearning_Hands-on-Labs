@@ -2,14 +2,11 @@
 
 ## 1. Dataset
 
-**Breast Cancer Wisconsin Diagnostic Dataset**
+**[Breast Cancer Wisconsin Diagnostic Dataset](https://huggingface.co/datasets/scikit-learn/breast-cancer-wisconsin)**
 - 569 records.
 - 30 numerical features.
 - Target variable: `diagnosis` (Benign / Malignant).
 - Features are derived from digitized images of fine needle aspirate (FNA) of breast masses.
-
-**Dataset on Hugging Face:**
-[Breast Cancer Wisconsin Diagnostic Dataset](https://huggingface.co/datasets/scikit-learn/breast-cancer-wisconsin)
 
 ---
 
@@ -216,9 +213,11 @@ plt.show()
 
 ## 3. Statement
 
-Utilizando el dataset **Iris**, disponible en Hugging Face (`scikit-learn/iris`), desarrolla un modelo de árbol de decisión para clasificar flores en tres especies: Setosa, Versicolor y Virginica. Realiza la exploración y preparación de los datos, el entrenamiento del modelo y su evaluación mediante métricas apropiadas. Visualiza e interpreta el árbol generado, experimenta con diferentes hiperparámetros y compara los resultados obtenidos. Finalmente, entrega un notebook Jupyter (`.ipynb`) que incluya la implementación, los resultados, las visualizaciones y una breve discusión sobre el rendimiento y la interpretabilidad del modelo.
+1\. A partir de los resultados obtenidos en el laboratorio de clasificación de tumores de mama con el dataset Breast Cancer Wisconsin, ¿qué métrica de desempeño consideras más idónea para evaluar el modelo y por qué? Justifica tu respuesta considerando las consecuencias de una clasificación incorrecta.
 
-**Dataset:** https://huggingface.co/datasets/scikit-learn/iris
+2\. Utilizando el dataset [Iris](https://huggingface.co/datasets/scikit-learn/iris), disponible en Hugging Face, desarrolla un modelo de árbol de decisión para clasificar flores en tres especies: Setosa, Versicolor y Virginica. Realiza la exploración y preparación de los datos, el entrenamiento y la evaluación del modelo mediante Accuracy, Precision, Recall, F1-score, ROC-AUC y Cross-Entropy. Finalmente, identifica la métrica de desempeño más adecuada para este problema y justifica tu elección. 
+
+Entrega un notebook (`.ipynb`) que incluya la implementación, los resultados, las visualizaciones y las conclusiones.
 
 
 
