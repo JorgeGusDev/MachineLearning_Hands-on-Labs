@@ -231,3 +231,6 @@ Utilizando el dataset California Housing de Hugging Face https://huggingface.co/
 El desarrollo del modelo deberá contemplar la división del conjunto de datos en entrenamiento y prueba, la implementación del algoritmo y el análisis de la convergencia de la función de costo. Asimismo, se deberá evaluar el desempeño predictivo mediante métricas como MAE (Mean Absolute Error), MSE (Mean Squared Error), RMSE (Root Mean Squared Error) u otras que consideres pertinentes.
 
 Finalmente, explica cómo la magnitud y el signo de los parámetros aprendidos reflejan la influencia de cada variable independiente en las predicciones del modelo.
+
+Entrega un notebook (`.ipynb`) que incluya la implementación, los resultados, las visualizaciones y las conclusiones de todo el laboratorio.
+
