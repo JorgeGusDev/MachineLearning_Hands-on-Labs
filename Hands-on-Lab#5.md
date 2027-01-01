@@ -181,3 +181,5 @@ columns = ['variance', 'skewness', 'curtosis', 'entropy', 'class']
 # TODO: Compute metrics and plot a confusion matrix
 # TODO: Tune C and gamma with GridSearchCV
 ```
+
+Entrega un notebook (`.ipynb`) que incluya la implementación, los resultados, las visualizaciones y las conclusiones de todo el laboratorio.
