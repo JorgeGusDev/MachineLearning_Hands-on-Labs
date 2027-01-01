@@ -1,16 +1,9 @@
 # Hands-on-Lab#1: Regresión Lineal con Gradient Descent
 
-## Objetivo
+## Prompt
+Implementa un modelo de Regresión Lineal desde cero utilizando Gradient Descent para predecir el salario de una persona en función de sus años de experiencia, empleando el dataset Salary Data disponible en [Kaggle](https://www.kaggle.com/datasets/mohithsairamreddy/salary-data/data) o en [Hugging Face](https://huggingface.co/spaces/Helena14/salary-predictor/blob/main/Salary_Data.csv). Utiliza como variable independiente los años de experiencia (`Years of Experience`) y como variable objetivo el salario (`Salary`). Realiza la normalización de los datos, el entrenamiento del modelo mediante la función de costo MSE, la visualización de la línea de regresión y el análisis de la convergencia del error.
 
-Implementar un caso práctico de **regresión lineal** usando **Gradient Descent** para predecir el salario de una persona según sus años de experiencia.
-
-Dataset: https://www.kaggle.com/datasets/mohithsairamreddy/salary-data/data 
-
-
-El dataset utilizado contiene dos columnas a utilizar:
-
-* `Years of Experience`
-* `Salary`
+Finalmente, desarrolla el Statement propuesto en el laboratorio.
 
 ---
 
