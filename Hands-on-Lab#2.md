@@ -1,10 +1,10 @@
 # Hands-on-Lab#2: Regresión Logística con Iris Species
 
-## Objetivo
+## Prompt
 
-Implementar un caso práctico de **regresión logística** para clasificar especies de flores Iris según sus características.
+Implementa un modelo de Regresión Logística para clasificar flores en tres especies: Setosa, Versicolor y Virginica, empleando el dataset Iris disponible en [Kaggle](https://www.kaggle.com/datasets/uciml/iris/data) o en [Hugging Face](https://huggingface.co/datasets/scikit-learn/iris). Utiliza como variables independientes la longitud y el ancho del sépalo (`SepalLengthCm`, `SepalWidthCm`) y la longitud y el ancho del pétalo (`PetalLengthCm`, `PetalWidthCm`), y como variable objetivo la especie de la flor (`Species`). Realiza la división y el escalamiento de los datos, el entrenamiento del modelo y la evaluación de su desempeño mediante Accuracy, Precision, Recall y F1-score.
 
-El dataset contiene información sobre medidas de sépalos y pétalos, junto con la especie correspondiente.
+Finalmente, desarrolla el Statement propuesto en el laboratorio.
 
 ---
 
