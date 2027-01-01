@@ -137,7 +137,7 @@ y_pred = model.predict(X_test_scaled)
 
 ## 8. Evaluar el modelo
 
-Evaluamos el modelo usando cuatro métricas principales de clasificación: **Accuracy**, **Precision**, **Recall** y **F1-score**.
+Evaluamos el desempeño del modelo mediante Accuracy, Precision, Recall, F1-score y Log Loss. Las primeras cuatro métricas evalúan las clases predichas, mientras que Log Loss evalúa las probabilidades asignadas a las clases reales.
 
 ```python
 accuracy = accuracy_score(y_test, y_pred)
