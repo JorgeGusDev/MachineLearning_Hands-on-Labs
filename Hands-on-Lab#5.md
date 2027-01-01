@@ -1,4 +1,4 @@
-# Hands-on Lab #5 – Support Vector Machines (SVM)
+# Hands-on Lab#5 – Support Vector Machines (SVM)
 
 ## Prompt
 
