@@ -98,8 +98,8 @@ Creamos el modelo de regresión logística y lo entrenamos con los datos de entr
 
 ```python
 model = LogisticRegression(
-    max_iter=1000,       # Número máximo de iteraciones
-    solver="lbfgs",      # Algoritmo de optimización, puede ser el descenso de gradiente sag
+    max_iter=1000,       # Número máximo de iteraciones. Puede reducirse y analizar las métricas.
+    solver="lbfgs",      # Algoritmo de optimización. Puede ser el descenso de gradiente sag
     tol=0.0001,          # Tolerancia de convergencia
     C=1.0,                # Inverso de la intensidad de regularización
     fit_intercept=True,  # Permite aprender el sesgo (bias)
